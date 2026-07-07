@@ -1,0 +1,39 @@
+:root{
+    --primary:#BEBEBE;
+
+    }
+    @font-face {
+        font-family: poppins;
+        src: url(./fonts/Poppins-Regular.ttf);
+    }
+    
+.btn-outline-gray{
+    outline: 2px solid #BEBEBE !important;
+}
+.fonts{
+font-family: poppins;
+}
+.email-box{
+    position: relative;
+    max-width: 500px;
+}
+.email-box .form-control{
+
+    height: 60px;
+    border-radius: 50px;
+    padding-right:150px ;
+}
+.email-box button{
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    bottom: 6px;
+    padding: 0 25px;
+    transform: translateY(-50%);
+    height: 48%;
+    border-radius: 50px;
+}
+.my-bg{
+    background-color: linear-gradient( #C1DEE8, #FBD9B9) !important;
+;
+}
